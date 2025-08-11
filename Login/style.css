@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+.login {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    width: 300px;
+}
+input, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+}
+button {
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
